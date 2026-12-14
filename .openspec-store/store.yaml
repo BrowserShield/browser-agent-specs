@@ -1,0 +1,3 @@
+version: 1
+id: browser-agent-specs
+remote: https://github.com/BrowserShield/browser-agent-specs.git
